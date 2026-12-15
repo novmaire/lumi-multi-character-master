@@ -1,0 +1,92 @@
+{
+  "id": "builtin-lumi-standar-utama",
+  "name": "Lumi - Standar Utama",
+  "schemaVersion": 7,
+  "head": {
+    "shape": "soft_boxy",
+    "width": 0.84,
+    "height": 0.72,
+    "depth": 0.76,
+    "topCurve": 0.14,
+    "cornerRadius": 0.14
+  },
+  "faceStyle": "sweet_anime",
+  "eyeConfig": {
+    "size": 1,
+    "width": 1,
+    "height": 1,
+    "spacing": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "tiltDeg": 0,
+    "irisColor": "default",
+    "irisSize": 1,
+    "pupilSize": 1,
+    "lashLength": 1,
+    "lashThickness": 1,
+    "highlightIntensity": 1,
+    "browShape": "default",
+    "browThickness": 1,
+    "blushIntensity": 1
+  },
+  "gaze": {
+    "x": 0,
+    "y": 0
+  },
+  "autoBlink": true,
+  "expression": "netral",
+  "skinColor": "#f4cab1",
+  "outfitStyle": "lumi_pastel_default",
+  "bodyScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "accessories": {
+    "clips": false,
+    "bows": false,
+    "flowers": false,
+    "headband": false,
+    "bonnet": false,
+    "hat": false,
+    "headphones": false
+  },
+  "externalConfig": {
+    "enabled": true,
+    "activeId": "glb-1797205760610-y9qq4",
+    "fileName": "ponytail_pink.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.23,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": 0,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.8,
+    "scaleY": 0.68,
+    "scaleZ": 0.78,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "motionMode": "idle",
+  "outlineOn": false,
+  "showReference": false,
+  "camera": {
+    "pos": [
+      0.4721,
+      1.9287,
+      8.5816
+    ],
+    "target": [
+      0,
+      1.56,
+      0
+    ],
+    "activeView": null
+  }
+}

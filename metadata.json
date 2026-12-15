@@ -1,0 +1,6 @@
+{
+  "name": "Lumi Animation Master",
+  "description": "Studio animasi 3D R15 Lumi satu kolom vertikal dengan preview 9:16 dan aset rambut permanen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
